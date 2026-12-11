@@ -1,0 +1,27 @@
+//w.a.c programw to perform insertion sort*//
+#include<stdio.h>
+int main(){
+	int a[100],n,j,i,temp;
+	printf("enter the size of the array");
+	scanf("%d",&n);
+	printf("enter array elements:\n");
+	for(i=0;i<n;i++){
+		scanf("%d",&a[i]);
+	}
+	for(i=0;i<n;i++){
+		temp=a[i];
+		j=i-1;
+		while(j>=0 && temp<a[j])
+		{
+		a[j+1]=a[j];
+		j--;
+		}
+		a[j+1]=temp;
+	}
+	printf("sorted array:\n");
+	for(i=0;i<n;i++)
+	{
+		printf("%d ,",a[i]);
+	}
+	return 0;
+}
